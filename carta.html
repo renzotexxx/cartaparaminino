@@ -1,0 +1,523 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>otra carta porque te amo muxo</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family: Arial, sans-serif;
+    background:#8B2635;
+    color:#F8F4E9;
+}
+
+audio{
+    width:100%;
+    margin-top:20px;
+}
+
+.gatocorazon{
+    display:block;
+    width:260px;
+    margin:40px auto;
+}
+
+
+
+/* Pantallas */
+
+.screen{
+    display:none;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+    text-align:center;
+}
+
+.active{
+    display:flex;
+}
+
+/* Pantalla contraseña */
+
+.password-screen{
+    flex-direction:column;
+}
+
+.password-screen h2{
+    font-size:2rem;
+    margin-bottom:15px;
+}
+
+.input-display{
+    font-size:2rem;
+    letter-spacing:12px;
+    margin:20px 0;
+}
+
+/* Teclado */
+
+.keypad{
+    display:grid;
+    grid-template-columns:repeat(3,70px);
+    gap:12px;
+}
+
+.key{
+    border:none;
+    border-radius:15px;
+    background:#1F4E5F;
+    color:white;
+    font-size:1.3rem;
+    padding:18px;
+    cursor:pointer;
+    transition:.2s;
+    box-shadow:0 4px 8px rgba(0,0,0,.2);
+}
+
+.key:hover{
+    background:#2B667A;
+    transform:translateY(-2px);
+}
+
+.key:active{
+    transform:scale(.95);
+}
+
+/* Carta */
+
+#notepadScreen{
+    padding:20px;
+}
+
+.notepad{
+    background:#FFF8F0;
+    color:#3A2A2A;
+    width:90%;
+    max-width:650px;
+    padding:30px;
+    border-radius:25px;
+    border:3px solid #E6C7B2;
+    box-shadow:0 10px 30px rgba(0,0,0,.2);
+    text-align:left;
+    line-height:1.8;
+    animation:aparecer .7s ease;
+}
+
+.notepad h3{
+    color:#8B2635;
+    margin-bottom:10px;
+}
+
+.notepad h4{
+    color:#8B2635;
+    margin-bottom:20px;
+}
+
+.notepad p{
+    margin-bottom:15px;
+}
+
+.firma{
+    text-align:right;
+    margin-top:25px;
+    font-size:1.1rem;
+    color:#8B2635;
+    font-weight:bold;
+}
+
+.letra-cancion{
+    margin-top:15px;
+    text-align:center;
+    font-size:1.1rem;
+    font-style:italic;
+    color:#8B2635;
+    min-height:60px;
+    font-weight:bold;
+}
+
+/* Animación */
+
+
+
+@keyframes aparecer{
+    from{
+        opacity:0;
+        transform:scale(.9);
+    }
+    to{
+        opacity:1;
+        transform:scale(1);
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- CONTRASEÑA -->
+
+<div id="passwordScreen" class="screen password-screen active">
+
+    <h2>🔒 Ingresa la contraseña</h2>
+
+    <div class="input-display" id="inputDisplay">••••</div>
+
+    <div class="keypad">
+
+        <button class="key" onclick="enterDigit('1')">1</button>
+        <button class="key" onclick="enterDigit('2')">2</button>
+        <button class="key" onclick="enterDigit('3')">3</button>
+
+        <button class="key" onclick="enterDigit('4')">4</button>
+        <button class="key" onclick="enterDigit('5')">5</button>
+        <button class="key" onclick="enterDigit('6')">6</button>
+
+        <button class="key" onclick="enterDigit('7')">7</button>
+        <button class="key" onclick="enterDigit('8')">8</button>
+        <button class="key" onclick="enterDigit('9')">9</button>
+
+        <div></div>
+        <button class="key" onclick="enterDigit('0')">0</button>
+        <div></div>
+
+    </div>
+
+</div>
+
+<!-- CARTA -->
+
+<div id="notepadScreen" class="screen">
+
+    <div class="notepad">
+
+        <h3>📅 2 Junio 2026</h3>
+        <h4>💌 Mi niño lindo</h4>
+
+        <p>
+            Yo se que te estoy atomizando con tanto reel, tanto texto diciendo como me siento,
+            pero realmente quiero que sepas lo feliz que me haces, lo agradecido que estoy de que estes nuevamente en mi vida,
+            desde ese dia me haz hecho sentir de una forma que nunca he sentido, y de verdad que te agradezco por eso,
+            vos lo haces inconscientemente, no lo dudo, pero aunque no lo creas tus pequeños gestos hacen que me muera por dentro, de una forma linda, claramente
+            me da bronca no tener las palabras o la capacidad de expresarte con exactitud lo que siento, pero realmente te amo con todo lo que soy, y no me voy a cansar
+            nunca de decirlo, porque es la verdad, te amo con todo mi corazón, y no me importa nada más que no sea hacerte feliz, porque tu felicidad es la mía.
+        </p>
+
+        <p>
+            Contigo aprendí, sigo aprendiendo lo que es amar a alguien de verdad
+            el amar con acciones, detalles, estar siempre, entender, apoyar, y sobre todo amar sin condiciones, sin esperar nada a cambio
+            solo amar, por amar, no me voy a cansar nunca de decirte cada día cuanto te amo, y lo bien que me haces sentir, lo feliz que me haces, aun asi con mis defectos,
+            mis inseguridades, mis miedos, errores que cometí, pero vos ahí estas, amándome igualmente y eso es lo que me hace amarte cada day mas.
+            Yo se que no soy perfecto ni mucho menos, pero vos me haces querer ser mejor cada día, por vos, por nosotros, y eso es algo que no puedo agradecerte lo suficiente,
+            gracias por quedarte a pesar de mis errores, gracias por tu paciencia, por ser la persona que sos.
+        </p>
+
+        <p>
+            Que nunca se te cruce por la cabeza el no hablar de como te sentis conmigo, porque yo quiero saberlo, quiero que me digas lo que te gusta, lo que no, lo que te hace feliz,
+            lo que te hace sentir mal, lo que te gusta de mi, lo que no, lo que te gusta de nosotros, lo que no, todo. Porque quiero saberlo, quiero escucharlo y entenderlo, quiero mejorar.
+            No quiero que te guardes nada, porque yo aprendí a no hacerlo, y estoy viendo que no hay nada mas lindo que expresar lo que uno siente, y mas aun si es un sentimiento lindo,
+            como el amor que siento por vos, quiero que lo sepas siempre, porque es lo mas lindo que me está pasando, podrá parecer apresurado, pero la verdad no puedo contener todo este amor que estoy
+            sintiendo, y quiero que lo vivas conmigo, quiero que lo sepas, porque como ya dije, es lo mas lindo que me está pasando, nunca me pasó algo asi, y no quiero que se me escape ni un segundo sin decirte lo mucho que te amo y lo feliz que me haces. 
+        </p>
+
+       <p>
+    Te amo demasiado ♡
+</p>
+
+<audio controls id="avos">
+    <source src="avos.mp3" type="audio/mpeg">
+</audio>
+
+<img src="gatoconcora.png" class="gatocorazon" alt="Sticker">
+
+<div id="letraCancion" class="letra-cancion">
+     Dale play 🥺
+</div>
+
+<div class="firma">
+
+<div class="firma">
+    Te ama mucho, Renzo 😛
+</div>
+
+    </div>
+
+</div>
+
+<script>
+
+const correctPassword = "1512";
+let input = "";
+
+function enterDigit(digit){
+
+    if(input.length < 4){
+        input += digit;
+    }
+
+    const display = document.getElementById("inputDisplay");
+
+    display.textContent = input + "•".repeat(4 - input.length);
+
+    if(input.length === 4){
+
+        if(input === correctPassword){
+
+            document
+                .getElementById("passwordScreen")
+                .classList.remove("active");
+
+            document
+                .getElementById("notepadScreen")
+                .classList.add("active");
+                
+    const audio = document.getElementById("avos");
+
+    audio.volume = 0.15;
+    audio.currentTime = 14;
+
+        } else {
+
+            setTimeout(() => {
+
+                alert("Casi, pero no, pista: es mi cumpleaños");
+
+                input = "";
+                display.textContent = "••••";
+
+            },150);
+
+        }
+    }
+}
+
+const audio = document.getElementById("avos");
+const letra = document.getElementById("letraCancion");
+
+audio.addEventListener("timeupdate", () => {
+
+    const t = audio.currentTime;
+
+    if(t >= 14 && t < 18){
+        letra.textContent = "Hablame de vos, que escucharte es oro";
+    }
+
+    else if(t >= 18 && t < 22){
+        letra.textContent = "Y si pierdo control lo es todo, no preguntes como";
+    }
+
+    else if(t >= 22 && t < 25){
+        letra.textContent = "Pero ahora soy adicto a vos, no preguntes como";
+    }
+
+    else if(t >= 26 && t < 28){
+        letra.textContent = "Pero ahora soy adicto a vos";
+    }
+
+    else if(t >= 28 && t < 30){
+        letra.textContent = "vos, yeah";
+    }
+
+     else if(t >= 31 && t < 41){
+        letra.textContent = "...";
+    }
+
+    else if(t >= 41 && t < 44){
+        letra.textContent = "Porque nada vale sin tí";
+    }
+
+    else if(t >= 45 && t < 46){
+        letra.textContent = "...";
+    }
+
+    else if(t >= 46 && t < 49){
+        letra.textContent = "Besos";
+    }
+
+    else if(t >= 49 && t < 53){
+        letra.textContent = "Del pecho a la pelvis";
+    }
+
+    else if(t >= 53 && t < 57){
+        letra.textContent = "Que entibian el cuerpo";
+    }
+
+        else if(t >= 57 && t < 59){
+        letra.textContent = "Y eso me hizo adicto a vos";
+    }
+
+        else if(t >= 59 && t < 62){
+        letra.textContent = "Vos";
+    }
+
+        else if(t >= 62 && t < 63){
+        letra.textContent = "No se si es amor";
+    }
+
+    else if(t >= 63 && t < 65){
+        letra.textContent = "Río mirando el phone";
+    }    
+
+        else if(t >= 65 && t < 66){
+        letra.textContent = "Nene te envidia el sol";
+    }
+
+        else if(t >= 66 && t < 67){
+        letra.textContent = "Porque brillás como el";
+    }
+    
+        else if(t >= 67 && t < 70){
+        letra.textContent = "Planetas a tu alrededor";
+    }
+
+        else if(t >= 71 && t < 72){
+        letra.textContent = "El viento sopla a tu merced";
+    }
+
+        else if(t >= 72 && t < 74){
+        letra.textContent = "La sabana se hizo mantel";
+    }
+
+        else if(t >= 74 && t < 76){
+        letra.textContent = "Porque arriba quiero comerte";
+    }
+
+        else if(t >= 76 && t < 78){
+        letra.textContent = "Tus piernas penetran mi mente";
+    }
+
+        else if(t >= 78 && t < 79){
+        letra.textContent = "Y siento ese medio caliente";
+    }
+
+        else if(t >= 79 && t < 80){
+        letra.textContent = "Hablame que quiero entenderte";
+    }
+    
+        else if(t >= 81 && t < 82){
+        letra.textContent = "Tas susurrandome un par de pecados";
+    }
+
+        else if(t >= 82 && t < 85){
+        letra.textContent = "Hagamoslo lento que yo soy paciente";
+    }
+
+        else if(t >= 85 && t < 87){
+        letra.textContent = "Creo que sufro paralisis estando dormido";
+    }
+
+        else if(t >= 87 && t < 89){
+        letra.textContent = "Porque estar con vos es un sueño";
+    }
+
+        else if(t >= 89 && t < 91){
+        letra.textContent = "Ya no me importa extrañar tu calor por las noches";
+    }
+
+        else if(t >= 91 && t < 93){
+        letra.textContent = "Porque el amor es mas fuerte";
+    }
+
+        else if(t >= 93 && t < 94){
+        letra.textContent = "Cuanto estés mal";
+    }
+
+        else if(t >= 94 && t < 95){
+        letra.textContent = "Quiero estar";
+    }
+
+        else if(t >= 95 && t < 97){
+        letra.textContent = "Hay vacios que no puedo reemplazar";
+    }
+
+        else if(t >= 97 && t < 99){
+        letra.textContent = "Pero si darle fin a tu soledad";
+    }
+
+        else if(t >= 99 && t < 100){
+        letra.textContent = "Ser vos mismo no es una incomodidad";
+    }
+
+        else if(t >= 101 && t < 102){
+        letra.textContent = "Curame de todos mis males mentales";
+    }
+
+        else if(t >= 102 && t < 104){
+        letra.textContent = "Gritemosle al tiempo que pare";
+    }
+
+        else if(t >= 104 && t < 105){
+        letra.textContent = "Soltate, enojate, retame";
+    }
+
+        else if(t >= 105 && t < 108){
+        letra.textContent = "Y si un dia te hago mal, si debes, soltame";
+    }
+
+        else if(t >= 108 && t < 111){
+        letra.textContent = "Baby";
+    }
+
+        else if(t >= 111 && t < 115){
+        letra.textContent = "Todo lo que tengo";
+    }
+
+        else if(t >= 115 && t < 119){
+        letra.textContent = "Ahora lo puedo perder";
+    }
+
+        else if(t >= 119 && t < 122){
+        letra.textContent = "Porque nada vale sin tí";
+    }
+
+        else if(t >= 122 && t < 124){
+        letra.textContent = "...";
+    }
+
+        else if(t >= 124 && t < 126){
+        letra.textContent = "Besos";
+    }
+
+        else if(t >= 126 && t < 130){
+        letra.textContent = "Del pecho a la pelvis";
+    }
+
+        else if(t >= 130 && t < 134){
+        letra.textContent = "Que entibian el cuerpo";
+    }
+
+        else if(t >= 134 && t < 138){
+        letra.textContent = "Y eso me hizo adicto a vos";
+    }
+
+        else if(t >= 138 && t < 142){
+        letra.textContent = "Hablame de vos, que escucharte es oro";
+    }
+
+        else if(t >= 142 && t < 144){
+        letra.textContent = "Y si pierdo control lo es todo";
+    }
+    
+        else if(t >= 144 && t < 146){
+        letra.textContent = "No preguntes como";
+    }
+    
+        else if(t >= 146 && t < 148){
+        letra.textContent = "Pero ahora soy adicto a vos";
+    }
+
+        else if(t >= 148 && t < 152){
+        letra.textContent = "...";
+    }
+});
+</script>
+
+</body>
+</html>
